@@ -47,6 +47,15 @@
   <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=GJRibeiroP&layout=compact&theme=tokyonight" />
 </p>
 
+<p align="left">
+  <img height="170" src="https://streak-stats.demolab.com?user=GJRibeiroP&theme=tokyonight" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GJRibeiroP&theme=tokyonight" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GJRibeiroP&theme=tokyo-night&area=true" />
+</p>
+
 ---
 
 ## 🚀 Philosophy
