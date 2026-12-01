@@ -3,10 +3,6 @@
 🚀 **student in the field of systems and software development | Python & .HTML Specialist**  
 🇧🇷 Brazil
 
-> I’m **passionate about technology and continuous learning**. As a hobby and hands-on lab, I run a **TrueNAS** server to explore automation, bot development, Linux, and server administration.
->
-> I’m deeply focused on **architecture, performance, clean code, and business-driven solutions**.
-
 ---
 
 ## 🌐 Where to find me
@@ -47,9 +43,6 @@
     <td><img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=GJRibeiroP&show_icons=true&theme=tokyonight" /></td>
     <td><img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=GJRibeiroP&layout=compact&theme=tokyonight" /></td>
   </tr>
-  <tr>
-    <td colspan="2"><img height="175" src="https://streak-stats.demolab.com?user=GJRibeiroP&theme=tokyonight" /></td>
-  </tr>
 </table>
 
 ---
@@ -67,3 +60,6 @@
 <p align="left">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GJRibeiroP&theme=tokyonight" />
 </p>
+ <tr>
+    <td colspan="2"><img height="175" src="https://streak-stats.demolab.com?user=GJRibeiroP&theme=tokyonight" /></td>
+  </tr>
