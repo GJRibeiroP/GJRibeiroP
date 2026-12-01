@@ -42,15 +42,16 @@
 
 ## 📊 GitHub Stats
 
-<p align="left">
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=GJRibeiroP&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=GJRibeiroP&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="left">
-  <img height="170" src="https://streak-stats.demolab.com?user=GJRibeiroP&theme=tokyonight" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GJRibeiroP&theme=tokyonight" />
-</p>
+<table>
+  <tr>
+    <td><img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=GJRibeiroP&show_icons=true&theme=tokyonight" /></td>
+    <td><img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=GJRibeiroP&layout=compact&theme=tokyonight" /></td>
+  </tr>
+  <tr>
+    <td><img height="175" src="https://streak-stats.demolab.com?user=GJRibeiroP&theme=tokyonight" /></td>
+    <td><img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GJRibeiroP&theme=tokyonight" /></td>
+  </tr>
+</table>
 
 ---
 
