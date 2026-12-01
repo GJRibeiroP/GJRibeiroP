@@ -48,8 +48,7 @@
     <td><img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=GJRibeiroP&layout=compact&theme=tokyonight" /></td>
   </tr>
   <tr>
-    <td><img height="175" src="https://streak-stats.demolab.com?user=GJRibeiroP&theme=tokyonight" /></td>
-    <td><img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GJRibeiroP&theme=tokyonight" /></td>
+    <td colspan="2"><img height="175" src="https://streak-stats.demolab.com?user=GJRibeiroP&theme=tokyonight" /></td>
   </tr>
 </table>
 
@@ -64,3 +63,7 @@
 
 ⭐ If you like my work, consider starring a repository  
 🤝 Always open to collaborations, partnerships, and cool ideas
+
+<p align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GJRibeiroP&theme=tokyonight" />
+</p>
