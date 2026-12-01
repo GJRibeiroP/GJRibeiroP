@@ -52,10 +52,6 @@
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GJRibeiroP&theme=tokyonight" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GJRibeiroP&theme=tokyo-night&area=true" />
-</p>
-
 ---
 
 ## 🚀 Philosophy
