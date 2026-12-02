@@ -3,8 +3,6 @@
 🚀 **student in the field of systems and software development | Python & .HTML Specialist**  
 🇧🇷 Brazil
 
-> I’m **passionate about technology and continuous learning**. As a hobby and hands-on lab, I run a **TrueNAS** server to explore automation, bot development, Linux, and server administration.
->
 > I’m deeply focused on **architecture, performance, clean code, and business-driven solutions**.
 
 ---
